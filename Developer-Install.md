@@ -1,6 +1,6 @@
 ##Instalation for Development of Frequent Updating##
 
-1.Install Blender
+1.Install [Blender](https://www.blender.org/download/)
 
 2.Set up a "scripts" folder somewhere on your computer.  It should contain two sub-folders: "addons" and "modules"
 ![](https://dl.dropboxusercontent.com/u/2586482/odc_public_documentation/scripts_folder.png)
@@ -23,3 +23,7 @@
     
 
   ![](https://dl.dropboxusercontent.com/u/2586482/odc_public_documentation/git_clone_2.png)
+
+6.  Enable the addon in user preferences.
+
+7.  Now, setup your project for editing in the directory that you cloned.  You can then push/pull changes as needed from github and when restarting blender, it will automatically reload the addon!
