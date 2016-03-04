@@ -3,13 +3,17 @@ Download and install the latest release of [Blender](https://www.blender.org/dow
 
 
 ##Install from .zip ##
-Download the source as a .zip from the [main github page](https://github.com/patmo141/odc_public)
+1. Download the source as a .zip from the [main github page](https://github.com/patmo141/odc_public)
 ![](https://dl.dropboxusercontent.com/u/2586482/odc_public_documentation/download_zip.png)
 
-Open Blender user preferences and press the install from file button.
+2. Open Blender user preferences and press the install from file button.
 ![](https://dl.dropboxusercontent.com/u/2586482/odc_public_documentation/insall_from_file.png)
 
-Navigate to where you downloaded the source
+3. Navigate to where you downloaded the source
 ![](https://dl.dropboxusercontent.com/u/2586482/odc_public_documentation/install_from_file2.png)
 
-##Setup to be a Developer##
+4. To enable the Addon, Check the box and save user setttings.  You may need to type in the search bar to help find it.
+![](https://dl.dropboxusercontent.com/u/2586482/odc_public_documentation/enable%20addon.png)
+
+##Setup for Developers##
+To be a developer, or if you would like to update the addon frequently, follow these instructions.
