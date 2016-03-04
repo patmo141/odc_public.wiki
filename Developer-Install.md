@@ -18,9 +18,8 @@
 
   Or Using Command Line:
 
-    `
     cd C:/scripts/addons
     git clone https://github.com/patmo141/odc_public odc_public
-    `
+    
 
   ![](https://dl.dropboxusercontent.com/u/2586482/odc_public_documentation/git_clone_2.png)
