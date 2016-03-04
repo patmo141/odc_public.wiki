@@ -13,7 +13,7 @@ This may seem like a lot for the regular user, but if you want an easy way to qu
 4.Install [GIT](https://git-scm.com/downloads). I prefer a simple [GUI (graphical user interface)](https://git-scm.com/downloads/guis) like GitExtensions.
 ![](https://dl.dropboxusercontent.com/u/2586482/odc_public_documentation/GITExtesions.png)
 
-5.Clone the project into the **addons **folder you set up in step 2.
+5.Clone the project into the **addons** folder you set up in step 2.
 
   Using the GUI:
   ![](https://dl.dropboxusercontent.com/u/2586482/odc_public_documentation/git_clone_1.png)
