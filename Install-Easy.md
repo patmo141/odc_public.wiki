@@ -16,4 +16,4 @@ Download and install the latest release of [Blender](https://www.blender.org/dow
 ![](https://dl.dropboxusercontent.com/u/2586482/odc_public_documentation/enable%20addon.png)
 
 ##Setup for Developers##
-To be a developer, or if you would like to update the addon frequently, follow these [instructions](https://github.com/patmo141/odc_public/wiki/Developer-Install).
+To be a developer, or if you would like to update the addon frequently, follow these [instructions](https://github.com/patmo141/odc_public/wiki/Install-Intermediate).
