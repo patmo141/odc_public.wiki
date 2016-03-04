@@ -13,13 +13,14 @@
 
 5.Clone the project into the **addons **folder you set up in step 2.
 
-Using the GUI:
-![](https://dl.dropboxusercontent.com/u/2586482/odc_public_documentation/git_clone_1.png)
+    Using the GUI:
+    ![](https://dl.dropboxusercontent.com/u/2586482/odc_public_documentation/git_clone_1.png)
 
-Or Using Command Line:
+    Or Using Command Line:
 
+    `
+    cd C:/scripts/addons
+    git clone https://github.com/patmo141/odc_public odc_public
+    `
 
-`cd C:/scripts/addons
-git clone https://github.com/patmo141/odc_public odc_public`
-
-![](https://dl.dropboxusercontent.com/u/2586482/odc_public_documentation/git_clone_2.png)
+    ![](https://dl.dropboxusercontent.com/u/2586482/odc_public_documentation/git_clone_2.png)
