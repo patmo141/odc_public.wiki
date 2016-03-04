@@ -1,4 +1,6 @@
-##Instalation for Development of Frequent Updating##
+##Installation for Easy Frequent Updating or Developing##
+
+This may seem like a lot for the regular user, but if you want an easy way to quickly update the addon, setting it up this way will save you a lot of time.  It makes installing the latest version of the addon as simple as a button click and restarting blender.  Furthermore, if you don't like the update, it makes reverting back to previous versions of the addon just as easy!  Here is how you do it.
 
 1.Install [Blender](https://www.blender.org/download/)
 
@@ -25,5 +27,11 @@
   ![](https://dl.dropboxusercontent.com/u/2586482/odc_public_documentation/git_clone_2.png)
 
 6.  Enable the addon in user preferences.
+![](https://dl.dropboxusercontent.com/u/2586482/odc_public_documentation/enable%20addon.png)
 
-7.  Now, setup your project for editing in the directory that you cloned.  You can then push/pull changes as needed from github and when restarting blender, it will automatically reload the addon!
+7.  Whenever you want to update the addon, simply run "git pull" from the command line, or using your Git GUI.
+![](https://dl.dropboxusercontent.com/u/2586482/odc_public_documentation/git_pull.png)
+
+8.  To revert back to a particular version.  Simply "checkout" that version with GIT and then restart Blender.
+![](https://dl.dropboxusercontent.com/u/2586482/odc_public_documentation/git_checkout.png)
+
