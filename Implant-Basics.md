@@ -4,7 +4,7 @@ The implant module is the basis for placing implant's and their components into 
 
 ## The Implant Panel
 The splint panel can be toggled on/off from the ODC Control panel.  The panel can also be collapsed with the small arrow at the top left. Also panels can be dragged and re-ordered to match your current work flow.  A list of the current splints you are working on is displayed.
-![](https://dl.dropboxusercontent.com/u/2586482/odc_public_documentation/Splint%20Basics/Splint%20Panel.png)
+![](https://dl.dropboxusercontent.com/u/2586482/odc_public_documentation/Implant%20Basics/Implant_panel.png)
 
 ##Starting Implant Project
 Adding implants to the Blender project simply let's the addon know which objects are involved with each implant.  There are two ways to start planning implants.
