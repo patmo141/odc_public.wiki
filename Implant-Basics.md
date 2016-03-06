@@ -10,8 +10,7 @@ The splint panel can be toggled on/off from the ODC Control panel.  The panel ca
 Adding implants to the Blender project simply let's the addon know which objects are involved with each implant.  There are two ways to start planning implants.
 
 1. **Add each implant individually.**  Simply press the "Add a Space" button, then select the tooth number from the drop down (green box) where you plan to place the implant (European numbering. Upper right fist molar is #16). 
-![](https://dl.dropboxusercontent.com/u/2586482/odc_public_documentation/Implant%20Basics/Add%20a%20Space.png)
-In really odd cases, like where you are placing 2 implants in the same spot (two roots of a molar), use the text box (yellow box) to type in a number.  Example 15.5 to indicate two implants in the same spot.
+![](https://dl.dropboxusercontent.com/u/2586482/odc_public_documentation/Implant%20Basics/Add%20a%20Space.png)  In really odd cases, like where you are placing 2 implants in the same spot (two roots of a molar), use the text box (yellow box) to type in a number.  Example 15.5 to indicate two implants in the same spot.
 ![](https://dl.dropboxusercontent.com/u/2586482/odc_public_documentation/Implant%20Basics/Add%20a%20Space%202.png)
 
 2. **Use the "Plan Multiple" function.**
