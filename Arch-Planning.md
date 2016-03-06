@@ -16,6 +16,9 @@ You can then edit the curve in edit mode.  A nice trick to flatten is to select 
 With the curve selected, press the place teeth on curve operator.  
 ![](https://dl.dropboxusercontent.com/u/2586482/odc_public_documentation/Arch%20Planning/Teeth%20on%20Curve.png)
 1. The "Max", "Mand" options tells the addon which arch to import
+
 2. The 2nd options tells whether to align the central fossa or cusp tips with the arch.  This makes setting up occlusion slightly more efficient, although articulating sets of teeth are not available at this time.
+
 3. The "limit" option (blue box) will only place teeth which there are corresponding restorations planned in the tooth panel.  Notice the 2nd molar is absent, even though it's length was considered in the distribution along the curve.
+
 4. The teeth may come in upside down depending on the direction the curve was drawn.  Simply check the reverse box to correct that.  This can be done in the undo/redo panel in the lower left (pink box).  This image has the popup shown and the undo/redo panel shown even though the undo/redo options will not be visible until after the operator is run.
