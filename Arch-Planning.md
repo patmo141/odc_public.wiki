@@ -15,6 +15,7 @@ You can then edit the curve in edit mode.  A nice trick to flatten is to select 
 ## Placing Teeth on the Curve
 With the curve selected, press the place teeth on curve operator.  
 ![](https://dl.dropboxusercontent.com/u/2586482/odc_public_documentation/Arch%20Planning/Teeth%20on%20Curve.png)
+
 1. The "Max", "Mand" options tells the addon which arch to import
 
 2. The 2nd options tells whether to align the central fossa or cusp tips with the arch.  This makes setting up occlusion slightly more efficient, although articulating sets of teeth are not available at this time.
