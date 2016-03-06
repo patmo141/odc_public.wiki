@@ -1,4 +1,4 @@
-# Splint Basics
+# Implant Basics
 
 The implant module is the basis for placing implant's and their components into a project.  Typically this is for visualizing a surgical plan, estimating implant locations in relation to prosthetic planning.
 
