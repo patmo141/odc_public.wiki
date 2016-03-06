@@ -11,7 +11,6 @@ Adding implants to the Blender project simply let's the addon know which objects
 
 1. **Add each implant individually.**  Simply press the "Add a Space" button, then select the tooth number from the drop down (green box) where you plan to place the implant (European numbering. Upper right fist molar is #16). 
 ![](https://dl.dropboxusercontent.com/u/2586482/odc_public_documentation/Implant%20Basics/Add%20a%20Space.png)
-
 In really odd cases, like where you are placing 2 implants in the same spot (two roots of a molar), use the text box (yellow box) to type in a number.  Example 15.5 to indicate two implants in the same spot.
 ![](https://dl.dropboxusercontent.com/u/2586482/odc_public_documentation/Implant%20Basics/Add%20a%20Space%202.png)
 
@@ -24,6 +23,5 @@ If planning multiple implants, the "Plan Multiple" function may be more efficien
 ![](https://dl.dropboxusercontent.com/u/2586482/odc_public_documentation/Implant%20Basics/3d_cursor_implant.png)
 2. Select the implant space in the implant panel.  And then click "Place Implant"
 ![](https://dl.dropboxusercontent.com/u/2586482/odc_public_documentation/Implant%20Basics/place_implant.png)
-
 In this case, because there is no other frame of reference, the implant is placed aligned with the world Z coordinates.  The implant platform will be at the 3d cursor.  The implant can then be manipulated into position.  See the Implant Intermediate documentation for methods to palce implants from prosthetic plans.
 ![](https://dl.dropboxusercontent.com/u/2586482/odc_public_documentation/Implant%20Basics/manipulate_implant.png)
