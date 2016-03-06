@@ -3,7 +3,7 @@
 The implant module is the basis for placing implant's and their components into a project.  Typically this is for visualizing a surgical plan, estimating implant locations in relation to prosthetic planning.
 
 ## The Implant Panel
-The splint panel can be toggled on/off from the ODC Control panel.  The panel can also be collapsed with the small arrow at the top left. Also panels can be dragged and re-ordered to match your current work flow.  A list of the current splints you are working on is displayed.
+The splint panel can be toggled on/off from the ODC Control panel.  The panel can also be collapsed with the small arrow at the top left. Also panels can be dragged and re-ordered to match your current work flow.  A list of the current implants you are working on is displayed.
 ![](https://dl.dropboxusercontent.com/u/2586482/odc_public_documentation/Implant%20Basics/Implant_panel.png)
 
 ##Starting Implant Project
