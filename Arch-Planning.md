@@ -23,3 +23,11 @@ With the curve selected, press the place teeth on curve operator.
 3. The "limit" option (blue box) will only place teeth which there are corresponding restorations planned in the tooth panel.  Notice the 2nd molar is absent, even though it's length was considered in the distribution along the curve.
 
 4. The teeth may come in upside down depending on the direction the curve was drawn.  Simply check the reverse box to correct that.  This can be done in the undo/redo panel in the lower left (pink box).  This image has the popup shown and the undo/redo panel shown even though the undo/redo options will not be visible until after the operator is run.
+
+## Manupulating the Curve
+At this point, the teeth are locked into the curve.  The whole arch can be moved by moving the curve object.  The teeth will follow along the curve if you bend it.  Here I have made a completely unnatural curve of Spee.  The sizes of the teeth however will not change if the arch length is significantly altered.
+
+![](https://dl.dropboxusercontent.com/u/2586482/odc_public_documentation/Arch%20Planning/editing_curve.png)
+
+## Confirming the Arch Plan
+Once the overall placement is correct, hit "Keep Arch Plan."  This unlocks the teeth from the curve.  Their positions and rotations can now be manipulated individually for fine tuning.
