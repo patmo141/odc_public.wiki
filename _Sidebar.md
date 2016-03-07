@@ -7,6 +7,8 @@
 * Crowns and Single Units
 * Implants
 * Splints
+* Aligning Models
+* Segmenting/Cutting Models
 
 ### Basic Demo Cases
 * Single Unit Crown
@@ -16,7 +18,9 @@
 ### Intermediate
 * Arch Planning
 * Die Editing/Repair
+* Cutbacks
 * Implant Temporary
+
 
 ### Advanced
 ### Index of Operator Instructions
