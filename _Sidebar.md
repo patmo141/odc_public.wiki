@@ -1,12 +1,12 @@
 ### Getting Started
-* Easy Install
-* Developer Install
-* Blender Basics
+* [Easy Install](https://github.com/patmo141/odc_public/wiki/Install-Easy)
+* [Developer Install](https://github.com/patmo141/odc_public/wiki/Install-Intermdiate)
+* [Blender Basics](https://cgcookie.com/course/blender-basics)
 
 ### Basics
 * Crowns and Single Units
-* Implants
-* Splints
+* [Implants](https://github.com/patmo141/odc_public/wiki/Implant-Basics)
+* [Splints](https://github.com/patmo141/odc_public/wiki/Splint-Basics)
 * Aligning Models
 * Segmenting/Cutting Models
 
@@ -16,7 +16,7 @@
 * Single Implant Guide
 
 ### Intermediate
-* Arch Planning
+* [Arch Planning](https://github.com/patmo141/odc_public/wiki/Arch-Planning)
 * Die Editing/Repair
 * Cutbacks
 * Implant Temporary
