@@ -17,7 +17,7 @@
 
 ### Intermediate
 * [Arch Planning](https://github.com/patmo141/odc_public/wiki/Arch-Planning)
-* Die Editing/Repair
+* [Die and Model Repair](https://github.com/patmo141/odc_public/wiki/Repairing-Defects-in-a-Model)
 * Cutbacks
 * Implant Temporary
 
