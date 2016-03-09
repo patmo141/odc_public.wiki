@@ -25,8 +25,15 @@ Symmetry lock is very useful for sculpting faces, and in other parts of sculptin
 ##Mask Parts of Mesh
 Masking is used to protect parts of the mesh from unintentional editing.  There are two options.  Mask all the areas you want to protect (like margins).  Alternatively you can mask the part you want to edit, and then invert.  I prefer the latter.  In this case, I use the mask to cover the defect, and then invert the mask.
 
-1. First, turn on the mask tool
+1. First, turn on the mask tool ('M' shortcut in 3d view or menu below).  Select front faces only (green box)
 ![](https://dl.dropboxusercontent.com/u/2586482/odc_public_documentation/Model%20Repair/enable_mask.png)
 
 2. Paint the mask on the area you want to alter, then invert the mask.
 ![](https://dl.dropboxusercontent.com/u/2586482/odc_public_documentation/Model%20Repair/invert_mask.png)
+
+##Sculpt!
+Here, I have used the fill brush to fill in a defect.  It takes a little practice.  The brush fills relative to the area of the mesh underneath the brush.  Use smaller brush to fill in smaller creases and defects.
+![](https://dl.dropboxusercontent.com/u/2586482/odc_public_documentation/Model%20Repair/Fill_deepen.png)
+
+In this case, I have used the INFLATE brush to round a sharp edge:
+![](https://dl.dropboxusercontent.com/u/2586482/odc_public_documentation/Model%20Repair/inflate_sharp_corners.png)
