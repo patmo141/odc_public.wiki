@@ -1,6 +1,6 @@
 ### Getting Started
 * [Easy Install](https://github.com/patmo141/odc_public/wiki/Install-Easy)
-* [Developer Install](https://github.com/patmo141/odc_public/wiki/Install-Intermdiate)
+* [Developer Install](https://github.com/patmo141/odc_public/wiki/Install-Intermediate)
 * [Blender Basics](https://cgcookie.com/course/blender-basics)
 
 ### Basics
