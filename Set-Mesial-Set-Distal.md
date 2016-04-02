@@ -3,7 +3,7 @@
 These functions are used to let the software know what objects should be used to establish contact with an adjacent tooth
 
 ## Basic Usage
-You must select an object to set it as the "mesial" or "distal" object. The tooth restoration panel designates which unti to link the selected object.  The unit which is highlighted in the panel will be the "owner" of the mesial or distal object which is selected.  This is important because if you are designing back to back restorations, the "restoration" of tooth 16 will be the "Distal" of tooth 15.
+You must select an object to set it as the "mesial" or "distal" object. The tooth restoration panel designates which unit to link the selected object.  The unit which is highlighted in the panel will be the "owner" of the mesial or distal object which is selected.  This is important because if you are designing back to back restorations, the "restoration" of tooth 16 will be the "Distal" of tooth 15.
 
 1. Select the unit in the tooth restoration panel
 
