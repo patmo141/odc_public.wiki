@@ -8,6 +8,7 @@ You must select an object to set it as the "mesial" or "distal" object. The toot
 1. Select the unit in the tooth restoration panel
 
 ![](https://dl.dropboxusercontent.com/u/2586482/odc_public_documentation/set_mesial/select_unit.png)
+
 2. Select the blender object in the 3d View or in the Outliner
 ![](https://dl.dropboxusercontent.com/u/2586482/odc_public_documentation/set_mesial/set_mesial_distal_basic.png)
 ![](https://dl.dropboxusercontent.com/u/2586482/odc_public_documentation/set_mesial/set_mesial_adjacent_master.png)
