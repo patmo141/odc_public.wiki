@@ -26,7 +26,9 @@ This may seem like a lot for the regular user, but if you want an easy way to qu
 
   ![](https://dl.dropboxusercontent.com/u/2586482/odc_public_documentation/git_clone_2.png)
 
-6.  Enable the addon in user preferences.
+6.  Enable the addon and it's dependencies in user preferences.
+![](https://dl.dropboxusercontent.com/u/2586482/odc_public_documentation/mes_relax.png)
+![](https://dl.dropboxusercontent.com/u/2586482/odc_public_documentation/loop_tools.png)
 ![](https://dl.dropboxusercontent.com/u/2586482/odc_public_documentation/enable%20addon.png)
 
 7.  Whenever you want to update the addon, simply run "git pull" from the command line, or using your Git GUI.
