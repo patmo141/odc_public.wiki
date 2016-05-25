@@ -16,5 +16,8 @@ Currently this addon is based on 2.76, soon to be upgraded to 2.77.
 4. To enable the Addon, Check the box and save user setttings.  You may need to type in the search bar to help find it.
 ![](https://dl.dropboxusercontent.com/u/2586482/odc_public_documentation/enable%20addon.png)
 
+5. Enable the Addon Dependencies (save user settings again)
+![](https://dl.dropboxusercontent.com/u/2586482/odc_public_documentation/mes_relax.png)
+![](https://dl.dropboxusercontent.com/u/2586482/odc_public_documentation/loop_tools.png)
 ##Setup for Developers##
 To be a developer, or if you would like to update the addon frequently, follow these [instructions](https://github.com/patmo141/odc_public/wiki/Install-Intermediate).
