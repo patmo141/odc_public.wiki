@@ -23,6 +23,8 @@
 
 
 ### Advanced
+* [Implant Temporary Bridge](https://github.com/patmo141/odc_public/wiki/Temporary-Bridge-(Implant))
+
 ### Index of Operator Instructions
 * [Set Mesial/Set Distaal](https://github.com/patmo141/odc_public/wiki/Set-Mesial-Set-Distal)
 * [FlexiTooth](https://github.com/patmo141/odc_public/wiki/FlexiTooth)
