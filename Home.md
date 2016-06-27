@@ -10,5 +10,5 @@ Here a few selections for things which can be done with Open Dental CAD
 
 ![](https://dl.dropboxusercontent.com/u/2586482/odc_public_documentation/Gallery/esthetic_preview.jpg)
 
-
+![](https://dl.dropboxusercontent.com/u/2586482/odc_public_documentation/Gallery/segmented_teeth.png)
 
