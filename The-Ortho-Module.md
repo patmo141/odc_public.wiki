@@ -1,4 +1,4 @@
-# The Ortho Panel
+## The Ortho Panel
 
-# Overview of Functions
+## Overview of Functions
 
