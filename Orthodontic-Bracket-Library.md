@@ -11,7 +11,7 @@ Correct orientation of the bracket is critical to the convenience features of th
 
 4. The local object origin, should be in the middle of the bracket, on the surface which touches the tooth.
 
-Here is an example of the Upper Right Canine (first image) and the lower right canine (second image).  A few things to notice.  The positive Z-axis (blue arrow) points outward to the facial in both situations.  The positive Y-axis (green arrow) points toward the incisal, which is down in the first image and up in the 2nd image.  The X-axis (red arrow) is parallel with the wire slot, but can point in either direction (left in first image, right in second).  Both these views have the local coordinate transform selected (the white arrow).
+Here is an example of the Upper Right Canine (first image) and the lower right canine (second image).  A few things are important to notice.  The positive Z-axis (blue arrow) points outward to the facial in both situations.  The positive Y-axis (green arrow) points toward the incisal, which is down in the first image and up in the 2nd image.  The X-axis (red arrow) is parallel with the wire slot, but can point in either direction (left in first image, right in second) based on the requirements of the first two constraints.  Both these images show the local coordinate transform selected (the white arrow).
 
 ![](https://dl.dropboxusercontent.com/u/2586482/odc_public_documentation/Bracket%20Library/axis_alignment.png)
 ![](https://dl.dropboxusercontent.com/u/2586482/odc_public_documentation/Bracket%20Library/axis_alignment_LR.png)
