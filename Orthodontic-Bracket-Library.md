@@ -1,9 +1,9 @@
 ## Creating a Bracket Library
-Import or model your bracket object into a .blend file.  Each bracket should be a separate object.  You can name the brackets whatever you like, I recommend some syntax which let's you know the intended tooth, and some of the clinical parameters of the bracket's prescription.  Eg,  "UR3_tip11_tq0" for an Upper Right Canine, with 11 degree tip and 0 degree torque.
+Import your models (or design from scratch) your bracket objects into a .blend file.  Each bracket should be a separate Blender object.  You can name the brackets whatever you like.  I recommend some syntax which let's you know the intended tooth, and some of the clinical parameters of the bracket's prescription.  Eg,  "UR3_tip11_tq0" for an Upper Right Canine, with 11 degree tip and 0 degree torque.
 
 ## Orientation of the Bracket
 Correct orientation of the bracket is critical to the convenience features of the ODC Orthodontic tools.
-1. The 'Z' axis should point out the face of the bracket
+1. The 'Z' axis should point toward the facial aspect of the bracket
 
 2. The local positive 'Y' axis should point toward the incisal, and be perpendicular to the wire slot, NOT aligned with the vertical alignment slot. This is important for the bracket being displayed correctly when first imported.
 
@@ -11,7 +11,7 @@ Correct orientation of the bracket is critical to the convenience features of th
 
 4. The local object origin, should be in the middle of the bracket, on the surface which touches the tooth.
 
-Here is an example of the Upper Right Canine (first image) and the lower right canine (second image).  A few things to notice.  The positive Z-axis (blue arrow) points outward to the facial.  The positive Y-axis (green arrow) points toward the incisal.  The X-axis (red arrow) is parallel with the wire slot, but can point in either direction.
+Here is an example of the Upper Right Canine (first image) and the lower right canine (second image).  A few things to notice.  The positive Z-axis (blue arrow) points outward to the facial in both situations.  The positive Y-axis (green arrow) points toward the incisal, which is down in the first image and up in the 2nd image.  The X-axis (red arrow) is parallel with the wire slot, but can point in either direction (left in first image, right in second).  Both these views have the local coordinate transform selected (the white arrow).
 
 ![](https://dl.dropboxusercontent.com/u/2586482/odc_public_documentation/Bracket%20Library/axis_alignment.png)
 ![](https://dl.dropboxusercontent.com/u/2586482/odc_public_documentation/Bracket%20Library/axis_alignment_LR.png)
