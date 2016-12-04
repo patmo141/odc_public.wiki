@@ -3,6 +3,7 @@ Import your models (or design from scratch) your bracket objects into a .blend f
 
 ## Orientation of the Bracket
 Correct orientation of the bracket is critical to the convenience features of the ODC Orthodontic tools.
+
 1. The 'Z' axis should point toward the facial aspect of the bracket
 
 2. The local positive 'Y' axis should point toward the incisal, and be perpendicular to the wire slot, NOT aligned with the vertical alignment slot. This is important for the bracket being displayed correctly when first imported.
