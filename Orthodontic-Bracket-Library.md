@@ -25,6 +25,7 @@ There are 2 ways a custom property can be added to a bracket.  The easiest way i
 From here you must add the following custom properties to your brackets for the visual aids to display correctly.
 * quadrant - must be lower case, can be UR, UL, LL, LR, 1, 2, 3, 4
 * tip -  any positive or negative number, in degrees
+* bracket_gauge - the length of the virtual bracket placement gauge
 
 Other properties will be supported in the future, and you can add any information you want to it!  Brand, author, system etc.
 
