@@ -33,11 +33,7 @@ Other properties will be supported in the future, and you can add any informatio
 Going through and adding and editing these properties one by one can be time consuming.  The following simple script will at least add the custom data properties, which you can then edit in the properties panel above.
 
 `for ob in bpy.data.objects:
-    
     if not ob.get('tip'):
-        
         ob['tip'] = 0.0
-    
     if not ob.get('torque'):
-        
         ob['torque'] = 0.0`
