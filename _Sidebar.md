@@ -26,7 +26,7 @@
 * [Implant Temporary Bridge](https://github.com/patmo141/odc_public/wiki/Temporary-Bridge-(Implant))
 
 ### Orthodotnics
-* [The Ortho Module]
+* [The Ortho Module](https://github.com/patmo141/odc_public/wiki/The-Ortho-Module)
 * [Bracket Library](https://github.com/patmo141/odc_public/wiki/Orthodontic-Bracket-Library)
 
 ### Index of Operator Instructions
