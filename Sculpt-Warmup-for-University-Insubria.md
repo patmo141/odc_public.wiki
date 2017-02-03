@@ -34,5 +34,12 @@ The goal of this exercise is to introduce you to the basics of Blender's sculpti
 
 ## 6.  Dyntopo
 Dyntopo is short for "Dynamic Topology."  Unlike sculpting previously, which only changes the location of mesh elements, Dyntopo sculpting can actually insert or remove geometry.
+  *  Select the lower premolar #35
+  *  Use the "T" panel to open the tool bar
+  *  Enable "Dynamic Topology"
+  *  Sculpt using the same brushes. You can toggle the wireframe view by pressing "Z"
+  *  Play with this for several minutes
 
 [![Dyntopo Sculpt](https://dl.dropboxusercontent.com/u/2586482/odc_public_documentation/warmup/sculpt/sculpt_4_thumb.png)](https://www.youtube.com/watch?v=sIdvqohnQsE)
+
+## 7.  When you have had enough fun (or frustration!), save the file and email to me.
