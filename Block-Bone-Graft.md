@@ -9,4 +9,4 @@ Import the maxilla .stl file
 ## Use the "Polytrim" tool to outline your planned graft
 For this you will need the [cut_mesh](https://github.com/patmo141/cut_mesh) addon installed.
 
-![](https://www.dropbox.com/s/qig409e240cphir/trim_area.gif?dl=0)
+![](https://www.dropbox.com/s/qig409e240cphir/trim_area.gif)
