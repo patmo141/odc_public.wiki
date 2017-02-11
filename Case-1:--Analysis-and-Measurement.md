@@ -18,7 +18,7 @@ In this case, we will use extensively the ruler/protractor and grease pencil to 
 * A short [video](https://youtu.be/TqbYpWvKnUQ)
 ![](https://dl.dropboxusercontent.com/u/2586482/odc_public_documentation/measurement_analysis/tooth_widths_measure.png)
 
-##  Measure the widths from view
+##  Measure the Widths from Frontal View
 We will take advantage of Orthographic views, and not snapping the measurement tool to measure the width of the teeth in the frontal view.  This is useful for example in "Golden Ratio" aesthetic planning.
 * Ensure that you are in "Orthographic View" by pressing **'Numpad 5'**
 * Then view the models from the frotnal view by pressing **'Numpad 1'**
@@ -26,3 +26,16 @@ We will take advantage of Orthographic views, and not snapping the measurement t
 * [video](https://youtu.be/WG4xSpWK81o)
 
 ![](https://dl.dropboxusercontent.com/u/2586482/odc_public_documentation/measurement_analysis/golden_measurments.png)
+
+##  (Optional) Bolton's Analysis
+This is such an interesting case not only because of the different heights of the teeth, but also because of the different extractions/missing teeth between the maxilla and the mandible. For this exercise, we will use the "Copy" function of the protractor to record the measurements into a .text document. We will then format that text document as a 'python' script to do our Bolton calculations.
+
+* Measure and record the length of the maxillary teeth from 1st molar to 1st molar.  This is accomplished bes by the following
+1. Complete all measurements in the measure tool.  Then press **'Enter'** to store them
+2. Split the screen, and convert the 2nd screen to a text editor
+3. Create a new text datablock
+4. Create a list object to store your measurements
+5. **'LeftClick'** on a measurement, 'Ctrl + C', then move the mouse over the text editor and 'Ctrl + V'.  Then add a comma and a space.  Repeat
+[video](https://youtu.be/i191NtzGkqQ)
+* Repeat for the mandibular teeth
+*save this file, we will use it later for a programming exercise!
