@@ -14,7 +14,6 @@ In this case, we will use extensively the ruler/protractor and grease pencil to 
 * Click on the "Ruler Protractor" button.
 * Start by 'Ctrl + LeftClick' and drag while holding 'Ctrl' to measure from embrasure to embrasure. Holding 'Ctrl' will keep the measurement snapped to the surface.
 * If you rotate from a different view, you can 'LeftClick' and drag to move the measurment ends "off" the surface to more accurately position to measure contacts.
-* A short [video](https://youtu.be/TqbYpWvKnUQ) here
 * Press 'Enter' to save the measurments.  The next time you enter the "Ruler/Protractor" your measurements will still be there
-
+* A short [video](https://youtu.be/TqbYpWvKnUQ)
 ![](https://dl.dropboxusercontent.com/u/2586482/odc_public_documentation/measurement_analysis/tooth_widths_measure.png)
