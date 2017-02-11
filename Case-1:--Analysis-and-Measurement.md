@@ -9,7 +9,7 @@ In this case, we will use extensively the ruler/protractor and grease pencil to 
 * With both object's selected, press 'Ctrl + A' and 'Apply Location'.  Then 'Ctrl + A' and 'Apply Rotation'
 ![](https://dl.dropboxusercontent.com/u/2586482/odc_public_documentation/measurement_analysis/center_models.gif)
 
-##  Measure Anterior 6 Widths of the Maxilla
+##  Measure Widths of the Anterior 6 of Maxilla
 * Open the 'T' Panel and navigate to the Grease Pencil tab
 * Click on the "Ruler Protractor" button.
 * Start by 'Ctrl + LeftClick' and drag while holding 'Ctrl' to measure from embrasure to embrasure. Holding 'Ctrl' will keep the measurement snapped to the surface.
@@ -17,3 +17,12 @@ In this case, we will use extensively the ruler/protractor and grease pencil to 
 * Press 'Enter' to save the measurments.  The next time you enter the "Ruler/Protractor" your measurements will still be there
 * A short [video](https://youtu.be/TqbYpWvKnUQ)
 ![](https://dl.dropboxusercontent.com/u/2586482/odc_public_documentation/measurement_analysis/tooth_widths_measure.png)
+
+##  Measure the widths from view
+We will take advantage of Orthographic views, and not snapping the measurement tool to measure the width of the teeth in the frontal view.  This is useful for example in "Golden Ratio" aesthetic planning.
+* Ensure that you are in "Orthographic View" by pressing 'Numpad 5'
+* Then view the models from the frotnal view by pressing 'Numpad 1'
+* "Ctrl + LeftMouse' and the embrasure, while holding 'LeftMouse,' release the 'Ctrl' key and drag.  This will snap the 1st end of the measurement tool to the surface of the model, but then move the 2nd end of the caliper perpendicular to your view.
+*[video](https://youtu.be/WG4xSpWK81o)
+
+![](https://dl.dropboxusercontent.com/u/2586482/odc_public_documentation/measurement_analysis/golden_measurments.png)
