@@ -21,4 +21,6 @@ If you do not have the cut_mesh addon, you can outline your planned graft region
 ## Enable "Dyntopo" and use sculpting tools to shape the graft
 ![](https://dl.dropboxusercontent.com/u/2586482/odc_public_documentation/block_graft/sculpted_graft.png)
 
-##Finallys, use the boolean modifier to subtract the bone model from the graft
+##Finally, use the boolean modifier to subtract the bone model from the graft
+You can add a boolean manually to your block graft, or you can use the convenience funtion in the Dentures panel.
+https://dl.dropboxusercontent.com/u/2586482/odc_public_documentation/block_graft/boolean_bone.gif
