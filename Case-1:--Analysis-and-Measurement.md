@@ -44,7 +44,8 @@ This is such an interesting case not only because of the different heights of th
 This part of the exercise will focus more heavily on the "Grease Pencil" which is a tool for drawing and annotating items in the 3D View.
 *  Decide whether annotations will be related to a single model, or to the entire scene.
 ![](https://dl.dropboxusercontent.com/u/2586482/odc_public_documentation/measurement_analysis/grease_scene_object.gif)
-*  Decide how the tool will draw in the 3D View.  There are several modes which are very useful
 * **Drawing on Model Surface**
 ![](https://dl.dropboxusercontent.com/u/2586482/odc_public_documentation/measurement_analysis/grease_surface.gif)
 
+* **Drawing in particular plane defined by cursor**
+![](https://dl.dropboxusercontent.com/u/2586482/odc_public_documentation/measurement_analysis/grease_line_cursor.gif)
