@@ -9,4 +9,16 @@ Import the maxilla .stl file
 ## Use the "Polytrim" tool to outline your planned graft
 For this you will need the [cut_mesh](https://github.com/patmo141/cut_mesh) addon installed.
 
-![](https://www.dropbox.com/s/qig409e240cphir/trim_area.gif)
+![](https://dl.dropboxusercontent.com/u/2586482/odc_public_documentation/block_graft/trim_area.gif)
+
+## (Alternative). Duplicate area in edit mode
+If you do not have the cut_mesh addon, you can outline your planned graft region in edit mode.  Use 'Shift + D' to duplicate what you have selected and then use 'P' to separate the duplicated geometry
+![](https://dl.dropboxusercontent.com/u/2586482/odc_public_documentation/block_graft/split_region.gif)
+
+##  Use the 'Meta Baseplate' function in the denture panel to solidify the region
+![](https://dl.dropboxusercontent.com/u/2586482/odc_public_documentation/block_graft/solidify_metaballs.gif)
+
+## Enable "Dyntopo" and use sculpting tools to shape the graft
+![](https://dl.dropboxusercontent.com/u/2586482/odc_public_documentation/block_graft/sculpted_graft.png)
+
+##Finallys, use the boolean modifier to subtract the bone model from the graft
