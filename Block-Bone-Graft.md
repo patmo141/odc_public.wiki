@@ -16,6 +16,7 @@ If you do not have the cut_mesh addon, you can outline your planned graft region
 ![](https://dl.dropboxusercontent.com/u/2586482/odc_public_documentation/block_graft/split_region.gif)
 
 ##  Use the 'Meta Baseplate' function in the denture panel to solidify the region
+While this fuction is called 'Meta Base Plate,' it really serves as a generic volumetric offsetting tool.  In this exercise we borrow its function to make a nice starting model to sculpt on.
 ![](https://dl.dropboxusercontent.com/u/2586482/odc_public_documentation/block_graft/solidify_metaballs.gif)
 
 ## Enable "Dyntopo" and use sculpting tools to shape the graft
