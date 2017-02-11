@@ -35,7 +35,7 @@ This is such an interesting case not only because of the different heights of th
 2. Split the screen, and convert the 2nd screen to a text editor
 3. Create a new text datablock
 4. Create a list object to store your measurements
-5. **'LeftClick'** on a measurement, 'Ctrl + C', then move the mouse over the text editor and 'Ctrl + V'.  Then add a comma and a space.  Repeat
-[video](https://youtu.be/i191NtzGkqQ)
+5. **'LeftClick'** on a measurement, **'Ctrl + C'**, then move the mouse over the text editor and **'Ctrl + V'**.  Then add a comma and a space.  Repeat
 * Repeat for the mandibular teeth
-*save this file, we will use it later for a programming exercise!
+* save this file, we will use it later for a programming exercise!
+* [video](https://youtu.be/i191NtzGkqQ)
