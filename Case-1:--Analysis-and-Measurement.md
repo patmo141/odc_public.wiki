@@ -47,7 +47,7 @@ This part of the exercise will focus more heavily on the "Grease Pencil" which i
 ![](https://dl.dropboxusercontent.com/u/2586482/odc_public_documentation/measurement_analysis/grease_surface.gif)
 * **Drawing defined by cursor**
 ![](https://dl.dropboxusercontent.com/u/2586482/odc_public_documentation/measurement_analysis/grease_line_cursor.gif)
-* **Polygone Drawing**
+* **Polygon Drawing**
 ![](https://dl.dropboxusercontent.com/u/2586482/odc_public_documentation/measurement_analysis/grease_poly_smile_line.gif)
 * **Endpoints Only Snapping**
 ![](https://dl.dropboxusercontent.com/u/2586482/odc_public_documentation/measurement_analysis/grease_enpoints_only.gif)
