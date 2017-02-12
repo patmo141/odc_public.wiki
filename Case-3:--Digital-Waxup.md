@@ -21,6 +21,8 @@ Doing this is not 100% necessary, but it will speed up the performance of some f
 * Cast Reduction:
 We will reduce the cast by 1mm to give us room to design freely.  We will borrow again the "Polytrim","Baseplate" and "Boolean" functions to accomplish this. First, use the [polytrim](https://github.com/patmo141/cut_mesh/wiki/Basic-Usage) tool to outline the planned teeth and duplicate the area. Stay approximately 1mm away from the gingigval crest because reduction will go 1mm past the margin you draw.
 
+
+
 * Method 1:  Full Reduction
 Use this method if planning to create temporary shell later
 
@@ -32,4 +34,4 @@ Use this method if planning to create temporary shell later
 
 ![](https://dl.dropboxusercontent.com/u/2586482/odc_public_documentation/waxup_temporary/cast_reduction.gif)
 
-
+![](https://dl.dropboxusercontent.com/u/2586482/odc_public_documentation/waxup_temporary/avoid_holes.gif)
