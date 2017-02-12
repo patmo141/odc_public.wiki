@@ -20,8 +20,9 @@ While this fuction is called 'Meta Base Plate,' it really serves as a generic vo
 ![](https://dl.dropboxusercontent.com/u/2586482/odc_public_documentation/block_graft/solidify_metaballs.gif)
 
 ## Enable "Dyntopo" and use sculpting tools to shape the graft
+Use the skills and concepts you learned in the [sculpting warmup](https://github.com/patmo141/odc_public/wiki/Sculpt-Warmup-for-University-Insubria) to shape the graft.
 ![](https://dl.dropboxusercontent.com/u/2586482/odc_public_documentation/block_graft/sculpted_graft.png)
 
 ##Finally, use the boolean modifier to subtract the bone model from the graft
 You can add a boolean manually to your block graft, or you can use the convenience funtion in the Dentures panel.
-https://dl.dropboxusercontent.com/u/2586482/odc_public_documentation/block_graft/boolean_bone.gif
+![](https://dl.dropboxusercontent.com/u/2586482/odc_public_documentation/block_graft/boolean_bone.gif)
