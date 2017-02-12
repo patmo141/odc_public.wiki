@@ -11,7 +11,8 @@ Like in the previous cases, align the models so that the global axes are aligned
 ![](https://dl.dropboxusercontent.com/u/2586482/odc_public_documentation/waxup_temporary/align_models.gif)
 
 ## Plan the Restorations
-Hypothetically, let's assume this patient needs/wants anterior 6 or 8 indirect restorations
+Hypothetically, let's assume this patient needs anterior 6 indirect restorations
+![](https://dl.dropboxusercontent.com/u/2586482/odc_public_documentation/waxup_temporary/plan_restorations.gif)
 
 ## Reduce the Cast
 We will borrow again the "Baseplate" and "Metaball" functions to reduce the master cast by 1mm.
