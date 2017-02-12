@@ -43,15 +43,15 @@ This is such an interesting case not only because of the different heights of th
 This part of the exercise will focus more heavily on the "Grease Pencil" which is a tool for drawing and annotating items in the 3D View.
 *  Decide whether annotations will be related to a single model, or to the entire scene.  There are advantages to either.  A rule of thumb is whether the information is needed when more than one object might be selected.
 ![](https://dl.dropboxusercontent.com/u/2586482/odc_public_documentation/measurement_analysis/grease_scene_object.gif)
-* **Drawing on Model Surface**
+* **Drawing on Model Surface** (good for landmarks and features)
 ![](https://dl.dropboxusercontent.com/u/2586482/odc_public_documentation/measurement_analysis/grease_surface.gif)
-* **Drawing defined by cursor**
+* **Drawing defined by cursor** (good for incisal edges and planes)
 ![](https://dl.dropboxusercontent.com/u/2586482/odc_public_documentation/measurement_analysis/grease_line_cursor.gif)
-* **Polygon Drawing**
+* **Polygon Drawing** (good for smile line)
 ![](https://dl.dropboxusercontent.com/u/2586482/odc_public_documentation/measurement_analysis/grease_poly_smile_line.gif)
-* **Endpoints Only Snapping**
+* **Endpoints Only Snapping** (good for root angulations)
 ![](https://dl.dropboxusercontent.com/u/2586482/odc_public_documentation/measurement_analysis/grease_enpoints_only.gif)
-* **Screen Drawing**
+* **Screen Drawing** (good for visual references)
 ![](https://dl.dropboxusercontent.com/u/2586482/odc_public_documentation/measurement_analysis/grease_view_drawing.gif)
 * **Combining the skills/concepts above, use the grease pencil and ruler to help develop your orthodontic and prosthetic plan to maximize the result for this case.  How much do we need to move teeth versus restore teeth?
 ![](https://dl.dropboxusercontent.com/u/2586482/odc_public_documentation/measurement_analysis/wear_and_gingival_zeniths2.png)
