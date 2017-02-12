@@ -53,6 +53,7 @@ This part of the exercise will focus more heavily on the "Grease Pencil" which i
 ![](https://dl.dropboxusercontent.com/u/2586482/odc_public_documentation/measurement_analysis/grease_enpoints_only.gif)
 * **Screen Drawing** (good for visual references)
 ![](https://dl.dropboxusercontent.com/u/2586482/odc_public_documentation/measurement_analysis/grease_view_drawing.gif)
-* **Combining the skills/concepts above, use the grease pencil and ruler to help develop your orthodontic and prosthetic plan to maximize the result for this case.  How much do we need to move teeth versus restore teeth?
+* **Combine the skills/concepts above**
+Use the grease pencil and ruler to help develop your orthodontic and prosthetic plan to maximize the result for this case.  How much do we need to move teeth versus restore teeth?
 ![](https://dl.dropboxusercontent.com/u/2586482/odc_public_documentation/measurement_analysis/wear_and_gingival_zeniths2.png)
 ![](https://dl.dropboxusercontent.com/u/2586482/odc_public_documentation/measurement_analysis/wear_and_gingival_zeniths.png)
