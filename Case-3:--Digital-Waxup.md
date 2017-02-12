@@ -43,3 +43,5 @@ Use this method if planning to create temporary shell later
 *  Import teeth
 *  Unhide the original cast
 *  Use grab, rotate, scale (all the skills from warmup #1!!) to place your teeth at an initial starting point
+
+##  Use "Flexi Tooth" to deform the teeth [VIDEO](https://youtu.be/Iap8ibP331o)
