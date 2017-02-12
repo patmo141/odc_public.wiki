@@ -37,3 +37,9 @@ Use this method if planning to create temporary shell later
 *  **Boolean Difference**
 ![](https://dl.dropboxusercontent.com/u/2586482/odc_public_documentation/waxup_temporary/boolean_reduction.gif)
 
+##  Get Some Teeth! [VIDEO](https://youtu.be/qYtR7JRhXS4)
+*  Set the Master Model
+*  Define a common insertion axis
+*  Import teeth
+*  Unhide the original cast
+*  Use grab, rotate, scale (all the skills from warmup #1!!) to place your teeth at an initial starting point
