@@ -13,3 +13,10 @@ As in the previous 3 exercises
 
 ## Repeat to place brackets around the arch
 ![](https://dl.dropboxusercontent.com/u/2586482/odc_public_documentation/indirect_bonding/root_angulations.png)
+![](https://dl.dropboxusercontent.com/u/2586482/odc_public_documentation/indirect_bonding/all_brackets.png)
+
+## Guides are saved in Grease Pencil layers per Object
+![](https://dl.dropboxusercontent.com/u/2586482/odc_public_documentation/indirect_bonding/bracket_guides.gif)
+
+## Join the Brackets to Model for Printing
+![](https://dl.dropboxusercontent.com/u/2586482/odc_public_documentation/indirect_bonding/model_for_printing.gif)
