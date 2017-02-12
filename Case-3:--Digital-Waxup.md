@@ -14,12 +14,18 @@ We will design the anterior 6 teeth.  To simplify this exercise, you can choose 
 ![](https://dl.dropboxusercontent.com/u/2586482/odc_public_documentation/waxup_temporary/plan_restorations.gif)
 
 ## Simplify and Reduce the Cast
-*  Isolate relevant parts.
+*  Isolate relevant anatomy
 Doing this is not 100% necessary, but it will speed up the performance of some functions.
 ![](https://dl.dropboxusercontent.com/u/2586482/odc_public_documentation/waxup_temporary/cast_simplification.gif)
 
-We will borrow again the "Baseplate" and "Metaball" functions to reduce the master cast by 1mm.
-First, use the polytrim tool to outline the anterior 6, staying aproximately 1mm away from the ginigval crest.
+* Cast Reduction:
+We will reduce the cast by 1mm to give us room to design freely.  We will borrow again the "Polytrim","Baseplate" and "Boolean" functions to accomplish this. First, use the [polytrim](https://github.com/patmo141/cut_mesh/wiki/Basic-Usage) tool to outline the planned teeth and duplicate the area. Stay approximately 1mm away from the gingigval crest because reduction will go 1mm past the margin you draw.
+
+* Method 1:  Full Reduction
+Use this method if planning to create temporary shell later
+
+* Method 2:  Facial Reduction
+
 ![](https://dl.dropboxusercontent.com/u/2586482/odc_public_documentation/waxup_temporary/trim_anterior.png)
 
 ![](https://dl.dropboxusercontent.com/u/2586482/odc_public_documentation/waxup_temporary/meta_baseplate_veneers.gif)
