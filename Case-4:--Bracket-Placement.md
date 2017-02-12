@@ -7,7 +7,9 @@ As in the previous 3 exercises
 *  Align the model/occlusal plane with Blender's world axes
 *  **'Ctrl + A'** Apply Location and Rotation
 *  Give it a material if you like
-
+![](https://dl.dropboxusercontent.com/u/2586482/odc_public_documentation/indirect_bonding/align_model.png)
 ## Enable The Ortho Tab, select a bracket and place it.
 ![](https://dl.dropboxusercontent.com/u/2586482/odc_public_documentation/indirect_bonding/basic_bracket.gif)
 
+## Repeat to place brackets around the arch
+![](https://dl.dropboxusercontent.com/u/2586482/odc_public_documentation/indirect_bonding/root_angulations.png)
