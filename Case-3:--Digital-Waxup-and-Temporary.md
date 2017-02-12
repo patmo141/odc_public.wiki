@@ -13,3 +13,10 @@ Like in the previous cases, align the models so that the global axes are aligned
 ## Plan the Restorations
 Hypothetically, let's assume this patient needs/wants anterior 6 or 8 indirect restorations
 
+## Reduce the Cast
+We will borrow again the "Baseplate" and "Metaball" functions to reduce the master cast by 1mm.
+First, use the polytrim tool to outline the anterior 6, staying aproximately 1mm away from the ginigval cres and embrasures.
+![](https://dl.dropboxusercontent.com/u/2586482/odc_public_documentation/waxup_temporary/trim_anterior.png)
+![](https://dl.dropboxusercontent.com/u/2586482/odc_public_documentation/waxup_temporary/cast_reduction.gif)
+
+
