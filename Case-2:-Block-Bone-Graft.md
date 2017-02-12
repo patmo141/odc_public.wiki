@@ -26,3 +26,6 @@ Use the skills and concepts you learned in the [sculpting warmup](https://github
 ##Finally, use the boolean modifier to subtract the bone model from the graft
 You can add a boolean manually to your block graft, or you can use the convenience funtion in the Dentures panel.
 ![](https://dl.dropboxusercontent.com/u/2586482/odc_public_documentation/block_graft/boolean_bone.gif)
+
+## Save this .blend file
+We will use this file again for an implant guide case, save another copy **implant_guide.blend**
