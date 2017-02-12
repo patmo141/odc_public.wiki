@@ -19,6 +19,8 @@ We will borrow again the "Baseplate" and "Metaball" functions to reduce the mast
 First, use the polytrim tool to outline the anterior 6, staying aproximately 1mm away from the ginigval crest.
 ![](https://dl.dropboxusercontent.com/u/2586482/odc_public_documentation/waxup_temporary/trim_anterior.png)
 
+![](https://dl.dropboxusercontent.com/u/2586482/odc_public_documentation/waxup_temporary/meta_baseplate_veneers.gif)
+
 ![](https://dl.dropboxusercontent.com/u/2586482/odc_public_documentation/waxup_temporary/cast_reduction.gif)
 
 
