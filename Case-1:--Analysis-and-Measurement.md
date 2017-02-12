@@ -27,7 +27,7 @@ We will take advantage of Orthographic views, and not snapping the measurement t
 
 ![](https://dl.dropboxusercontent.com/u/2586482/odc_public_documentation/measurement_analysis/golden_measurments.png)
 
-##  (Optional) Bolton's Analysis
+##  (Optional) Bolton's Analysis [Video](https://youtu.be/i191NtzGkqQ)
 This is such an interesting case not only because of the different heights of the teeth, but also because of the different extractions/missing teeth between the maxilla and the mandible. For this exercise, we will use the "Copy" function of the protractor to record the measurements into a .text document. We will then format that text document as a 'python' script to do our Bolton calculations.
 
 * Measure and record the length of the maxillary teeth from 1st molar to 1st molar.  This is accomplished bes by the following
@@ -38,14 +38,19 @@ This is such an interesting case not only because of the different heights of th
 5. **'LeftClick'** on a measurement, **'Ctrl + C'**, then move the mouse over the text editor and **'Ctrl + V'**.  Then add a comma and a space.  Repeat
 * Repeat for the mandibular teeth
 * save this file, we will use it later for a programming exercise!
-* [video](https://youtu.be/i191NtzGkqQ)
 
 ## Tooth Heights, Gingival Zeniths, Root Angulations
 This part of the exercise will focus more heavily on the "Grease Pencil" which is a tool for drawing and annotating items in the 3D View.
-*  Decide whether annotations will be related to a single model, or to the entire scene.
+*  Decide whether annotations will be related to a single model, or to the entire scene.  There are advantages to either.  A rule of thumb is whether the information is needed when more than one object might be selected.
 ![](https://dl.dropboxusercontent.com/u/2586482/odc_public_documentation/measurement_analysis/grease_scene_object.gif)
 * **Drawing on Model Surface**
 ![](https://dl.dropboxusercontent.com/u/2586482/odc_public_documentation/measurement_analysis/grease_surface.gif)
-
-* **Drawing in particular plane defined by cursor**
+* **Drawing defined by cursor**
 ![](https://dl.dropboxusercontent.com/u/2586482/odc_public_documentation/measurement_analysis/grease_line_cursor.gif)
+* **Polygone Drawing**
+![](https://dl.dropboxusercontent.com/u/2586482/odc_public_documentation/measurement_analysis/grease_poly_smile_line.gif)
+* **Endpoints Only Snapping**
+![](https://dl.dropboxusercontent.com/u/2586482/odc_public_documentation/measurement_analysis/grease_enpoints_only.gif)
+* **Screen Drawing**
+![](https://dl.dropboxusercontent.com/u/2586482/odc_public_documentation/measurement_analysis/grease_view_drawing.gif)
+
