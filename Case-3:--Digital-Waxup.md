@@ -26,7 +26,6 @@ We will reduce the cast by 1mm to give us room to design freely.  We will borrow
 * **Method 1:  Full Reduction**
 Use this method if planning to create temporary shell later
 ![](https://dl.dropboxusercontent.com/u/2586482/odc_public_documentation/waxup_temporary/full_rediction_trim_anterior.png)
-![](https://dl.dropboxusercontent.com/u/2586482/odc_public_documentation/waxup_temporary/full_reduction_region.png)
 ![](https://dl.dropboxusercontent.com/u/2586482/odc_public_documentation/waxup_temporary/generate_full_reduction.gif)
 
 * **Method 2:  Facial Reduction**
@@ -36,5 +35,5 @@ Use this method if planning to create temporary shell later
 
 
 *  **Boolean Difference**
-
+![](https://dl.dropboxusercontent.com/u/2586482/odc_public_documentation/waxup_temporary/boolean_reduction.gif_
 ![](https://dl.dropboxusercontent.com/u/2586482/odc_public_documentation/waxup_temporary/avoid_holes.gif)
