@@ -26,3 +26,14 @@ This will help us with final positioning of the implant, to be able to visualize
 *  Add a splint (make sure the link to selected box is checked) and name it
 ![](https://dl.dropboxusercontent.com/u/2586482/odc_public_documentation/case5_single_implant/plan_guide.gif)
 
+## Splint Outline
+![](https://dl.dropboxusercontent.com/u/2586482/odc_public_documentation/case5_single_implant/splint_outline.gif)
+
+## Splint Base
+![](https://dl.dropboxusercontent.com/u/2586482/odc_public_documentation/case5_single_implant/splint_base.gif)
+
+## Outer Cylinder
+![](https://dl.dropboxusercontent.com/u/2586482/odc_public_documentation/case5_single_implant/outer_cylinder.gif)
+
+## Finalize the Guide
+![](https://dl.dropboxusercontent.com/u/2586482/odc_public_documentation/case5_single_implant/finalize_guide.gif)
