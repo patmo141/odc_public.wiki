@@ -1,1 +1,14 @@
-Coming Soon
+#Animate Teeth
+Blender has many powerful animation tools and they can be utilized for planning tooth movements.  The orthodontic tools in ODC are the some fot the newest and least developed.  This is most likely due to the fact that as a general dentist, my orthodontic training and experience is not as strong as the other disciplines.  Never the less, there are some interesting tools to show case.
+
+
+##  Pick a Case
+You can pick any of the models from the previous cases to work with.
+![](https://dl.dropboxusercontent.com/u/2586482/odc_public_documentation/tooth_animation/case_0.png)
+![](https://dl.dropboxusercontent.com/u/2586482/odc_public_documentation/tooth_animation/case_1.png)
+
+## Isolate the Teeth
+This is by far the most laborious process in digital orthodontics.  There are many research papers dedicated to streamlining and even automating this task. Unfortunately, in Blender, that task is still fairly manual.  I have provided 2 cases with all of the teeth separated.  I would like to you repeat this process for 1 quadrant, then re-open the file I have provided and start there to save time.  It takes about 25-30 minutes to separate all the teeth in an arch.
+
+![](https://dl.dropboxusercontent.com/u/2586482/odc_public_documentation/tooth_animation/teeth_separated.png)
+
