@@ -1,5 +1,5 @@
 # Single Implant (and Pilot Hole Guide)
-For this case, we will build off of the block [block graft](https://github.com/patmo141/odc_public/wiki/Case-2:-Block-Bone-Graft) from earlier.  Open the case, and save a copy as "lastname_implant_guide.blend"
+For this case, we will build off of the [block graft](https://github.com/patmo141/odc_public/wiki/Case-2:-Block-Bone-Graft) case from earlier.  Open the case, and save a copy as "lastname_implant_guide.blend"
 
 ## Set Up The Case
 *  Import the tooth_roots.stl
