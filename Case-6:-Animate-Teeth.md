@@ -20,3 +20,9 @@ This is by far the most laborious process in digital orthodontics.  There are ma
 ![](https://dl.dropboxusercontent.com/u/2586482/odc_public_documentation/tooth_animation/set_origin.gif)
 
 ## Save your Case!!
+
+## Estimate The Roots [Video](https://youtu.be/RxU7iHWBaVY)
+At this point, I do not take any root positions into account in any orthodontic simulations.  However, later I hope to incorporate center of resistance and center of rotation estimates to help more realistically simulate/plan tooth movements.
+*  Run the "Add Roots" function.  Try to estimate the root position by looking down the long axis of the crown.  **'LeftMouse'** on the incisal edge or center of the tooth.
+*  After the initial placement, you can adjust root positions with the "Adjust Roots" function
+*  Once you have the roots placed, you can keep the root positions
