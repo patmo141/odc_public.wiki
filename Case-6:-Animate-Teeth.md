@@ -26,4 +26,4 @@ At this point, I do not take any root positions into account in any orthodontic 
 *  Run the "Add Roots" function.  Try to estimate the root position by looking down the long axis of the crown.  **'LeftMouse'** on the incisal edge or center of the tooth.
 *  After the initial placement, you can adjust root positions with the "Adjust Roots" function
 *  Once you have the roots placed, you can keep the root positions
-[](https://dl.dropboxusercontent.com/u/2586482/odc_public_documentation/tooth_animation/root_estimates.png)
+![](https://dl.dropboxusercontent.com/u/2586482/odc_public_documentation/tooth_animation/root_estimates.png)
