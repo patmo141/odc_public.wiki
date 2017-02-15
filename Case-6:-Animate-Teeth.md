@@ -22,8 +22,24 @@ This is by far the most laborious process in digital orthodontics.  There are ma
 ## Save your Case!!
 
 ## Estimate The Roots [Video](https://youtu.be/RxU7iHWBaVY)
-At this point, I do not take any root positions into account in any orthodontic simulations.  However, later I hope to incorporate center of resistance and center of rotation estimates to help more realistically simulate/plan tooth movements.
+At this point, I do not take any root positions into account in any orthodontic simulations.  However, later I hope to incorporate center of resistance and center of rotation estimates to help more realistically simulate/plan tooth movements.  At this time, the roots just help as a visual aid in planning movements.
 *  Run the "Add Roots" function.  Try to estimate the root position by looking down the long axis of the crown.  **'LeftMouse'** on the incisal edge or center of the tooth.
-*  After the initial placement, you can adjust root positions with the "Adjust Roots" function
-*  Once you have the roots placed, you can keep the root positions
+*  After the initial placement, you can adjust root positions with the "Adjust Roots" function.  **'RightMouse'** to select the root tips and use **'G'** and **'R'** to position them just like any other object
+*  When finished, press "Finish Roots" in the Orthodontics tool panel.
 ![](https://dl.dropboxusercontent.com/u/2586482/odc_public_documentation/tooth_animation/root_estimates.png)
+
+##  Change How The Roots are Visualized
+This can be helpful when planning.  I find I like the conical look when trying to adjust the root relative to the crown, but the thinner lines work better for planning.
+![](https://dl.dropboxusercontent.com/u/2586482/odc_public_documentation/tooth_animation/root_visualize.gif)
+
+##  Set Root Parents
+This function joins the roots to the crown, allowing you to manipulate the crown and the root follow along.  Later is will also set up the modifiers needed to estimate deformation in the gingival tissues
+![](https://dl.dropboxusercontent.com/u/2586482/odc_public_documentation/tooth_animation/root_parents.gif)
+
+## Animate the Teeth 
+This step follows the exact procedure as [Warmup 3](https://github.com/patmo141/odc_public/wiki/Warmup-3:--Very-Basic-Animation)
+*  Make sure the Frame is at 0 for the beginning of treatment
+*  Hit "Capture Position."
+*  Move timeline to last frame
+*  Rotate and Postion teeth to their desired locations
+*  Hit "Capture Position"
