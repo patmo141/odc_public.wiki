@@ -11,4 +11,4 @@ You can pick any of the models from the previous cases to work with.
 This is by far the most laborious process in digital orthodontics.  There are many research papers dedicated to streamlining and even automating this task. Unfortunately, in Blender, that task is still fairly manual.  I have provided 2 cases with all of the teeth separated.  I would like to you repeat this process for 1 quadrant, then re-open the file I have provided and start there to save time.  It takes about 25-30 minutes to separate all the teeth in an arch.
 
 ![](https://dl.dropboxusercontent.com/u/2586482/odc_public_documentation/tooth_animation/teeth_separated.png)
-
+![](https://dl.dropboxusercontent.com/u/2586482/odc_public_documentation/tooth_animation/teeth_separated1.png)
