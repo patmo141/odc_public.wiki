@@ -12,3 +12,9 @@ This is by far the most laborious process in digital orthodontics.  There are ma
 
 ![](https://dl.dropboxusercontent.com/u/2586482/odc_public_documentation/tooth_animation/teeth_separated.png)
 ![](https://dl.dropboxusercontent.com/u/2586482/odc_public_documentation/tooth_animation/teeth_separated1.png)
+
+## Re-Set the origins of the teeth
+*  Hide the original casts
+*  Select your segmented teeth
+*  press 'Shift + Ctrl + Alt + C' or choose "Set Origin" from the spacebar search menu
+![](https://dl.dropboxusercontent.com/u/2586482/odc_public_documentation/tooth_animation/set_origin.gif)
