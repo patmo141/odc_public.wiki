@@ -44,3 +44,6 @@ This step follows the exact procedure as [Warmup 3](https://github.com/patmo141/
 *  Rotate and Postion teeth to their desired locations
 *  Hit "Capture Position"
 ![](https://dl.dropboxusercontent.com/u/2586482/odc_public_documentation/tooth_animation/animate_teeth.gif)
+
+##  Optionally Complete the Case
+![](https://dl.dropboxusercontent.com/u/2586482/odc_public_documentation/tooth_animation/animate_teeth_final.gif)
