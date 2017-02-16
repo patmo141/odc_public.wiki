@@ -3,13 +3,14 @@ Several of colleagues have contributed to the tooth library over the last few ye
 
 *  In early 2011, Scott (USA) from Dental Lab Network provided me with some scanned STL files of teeth.
 
-## IMAGE SOON ##
+** image soon **
 
 They were medium detail and all triangle meshes, but they were enough to get started on.
 *  In March 2011, Armin Kirsten (DE) and I collaborated on designing the all-quadrilateral base meshes based on those teeth.  I recently reviewed our emails and we exchanged over 60 emails over several months while learning about mesh topology and assigning the quads to the tooth forms.  Here are some of the annotated images we shared while designing the topology.
 
 ![](https://dl.dropboxusercontent.com/u/2586482/odc_public_documentation/Tooth%20Library/Contributors/grease_topology1.jpg)
 ![](https://dl.dropboxusercontent.com/u/2586482/odc_public_documentation/Tooth%20Library/Contributors/grease_topology2.jpg)
+![](https://dl.dropboxusercontent.com/u/2586482/odc_public_documentation/Tooth%20Library/Contributors/topology_3.jpg)
 
 *  June 2011 the base meshes were finished.  I shared the base library and some blender sculpting tutorials and asked people to submit their sculpts on the base meshes to the project.
 
