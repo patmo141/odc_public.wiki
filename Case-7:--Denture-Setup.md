@@ -12,7 +12,7 @@ These models are already mounted.  Ignore the small bumps on the surface.  The a
 *  Set the grease pencil target to Cursor, and place the 3D cursor on the surface of the maxillary cast
 *  Mark the incisive papilla with a horizontal line stroke
 *  Enable Editing on the Grease Pencil Strokes
-*  Select the stroke and duplicate it **'Shift + D'**
+*  Select the stroke and duplicate it **'Shift + D'** then **'RightMouse'** to cancel the grab
 *  **'G'** then **'Y'** then **'7'** to move the line 7mm anterior to estimate the incisal edge position
 ![](https://dl.dropboxusercontent.com/u/2586482/odc_public_documentation/Case%207/grease_p1.gif)
 
