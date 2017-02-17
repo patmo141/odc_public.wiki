@@ -1,7 +1,7 @@
 ##Get Blender##
 Download and install the latest release of [Blender](https://www.blender.org/download/)
 
-Currently this addon is based on 2.76, soon to be upgraded to 2.77.
+Currently this addon is based on 2.77a, soon to be upgraded to 2.78b.
 
 ##Install from .zip ##
 1. Download the source as a .zip from the [main github page](https://github.com/patmo141/odc_public)
