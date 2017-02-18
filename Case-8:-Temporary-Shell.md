@@ -10,19 +10,23 @@ It empowers users to accomplish their ideas with less effort.
 
 ## Assign Teeth to a Bridge and Join Together
 * Select all of your crown units in the 3DView by **'Shift + RightClick'**
-* Press **"Plan Selected Units as Bridge."**  You can make all 6 units as a single temporary, or you can select the right side as one bridge and the left side as another bridge
-
+* Press **"Plan Selected Units as Bridge."** 
+* Use the function **"Make Bridge Shell"** to apply boolean modifiers to join all of the teeth.  Ensure that the teeth overlap enough at the contacts to join.
 ![](https://dl.dropboxusercontent.com/u/2586482/odc_public_documentation/Case8/solid_bridge.gif)
 
-## Generate Bridge Shell
-* Use the function **"Make Bridge Shell"** to apply boolean modifiers to join all of the teeth.  Ensure that the teeth overlap enough at the contacts to join.
+## Subtract Cast Method 1:
+*  Try Boolean with master cast directly
 ![](https://dl.dropboxusercontent.com/u/2586482/odc_public_documentation/Case8/boolean_cast.gif)
 
+## Subtract Cast Method 2:
+* Use the function **"Prep from Shell"** from the Crown functions
+* **'Join Intaglios to Shell'** to make the bridge solid
+* Then boolean with master cast
 ![](https://dl.dropboxusercontent.com/u/2586482/odc_public_documentation/Case8/boolean_cast2.gif)
 
-* Use the function **"Prep from Shell"** from the Crown functions
 
-* **'Join Intaglios to Shell'** to make the bridge solid
+
+
 
 
 ## Subtract the Altered master Cast
