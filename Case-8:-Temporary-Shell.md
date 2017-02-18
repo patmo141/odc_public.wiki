@@ -5,7 +5,6 @@ This is a relatively easy concept, however the number of steps needed to perform
 It empowers users to accomplish their ideas with less effort.
 
 ## Start with your waxup file
-
 ![](https://dl.dropboxusercontent.com/u/2586482/odc_public_documentation/Case8/waxup.png)
 
 ## Assign Teeth to a Bridge and Join Together
@@ -21,13 +20,9 @@ It empowers users to accomplish their ideas with less effort.
 ## Subtract Cast Method 2:
 * Use the function **"Prep from Shell"** from the Crown functions
 * **'Join Intaglios to Shell'** to make the bridge solid
-* Then boolean with master cast
+* Then boolean with master cast by adding a Boolean Modifier, Target the Master Cast and.
 ![](https://dl.dropboxusercontent.com/u/2586482/odc_public_documentation/Case8/boolean_cast2.gif)
 
-
-
-
-
-
-## Subtract the Altered master Cast
-*  For this, you can manually add a boolean modifier with difference to the master model.
+## Alternative
+* When you add the Boolean Modifier to the bridge, isntead make it a Union, which will create a very nice model to 3d print of your waxup
+![](https://dl.dropboxusercontent.com/u/2586482/odc_public_documentation/Case8/boolean_cast3.gif)
