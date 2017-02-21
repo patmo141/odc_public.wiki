@@ -10,7 +10,7 @@ Currently this addon is based on 2.77a, soon to be upgraded to 2.78b.
 2. Open Blender user preferences and press the install from file button.
 ![](https://dl.dropboxusercontent.com/u/2586482/odc_public_documentation/insall_from_file.png)
 
-3. Navigate to where you downloaded the source.  Select the file and press 'Install From ZIP"
+3. Navigate to where you downloaded the source.  Select the file and press 'Install From File"
 ![](https://dl.dropboxusercontent.com/u/2586482/odc_public_documentation/install_from_file2.png)
 
 4. To enable the Addon, Check the box and save user setttings.  You may need to type in the search bar to help find it.
