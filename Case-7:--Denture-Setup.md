@@ -40,6 +40,7 @@ This tool is a convenience tool to help place Bezier Curves in your project.  Th
 *  **'S'** then **'Z'** then **'0'** which will flatten them in the Z direction (a neat trick)
 *  **'G'** to then move the occlusal plane down to the other guide line
 *  Adjust as necessary
+*  **'Case_7_1.blend'** has up the this step completed.
 ![](https://dl.dropboxusercontent.com/u/2586482/odc_public_documentation/Case%207/develop_arch2.gif)
 
 ## Use the Arch Planning Functions
