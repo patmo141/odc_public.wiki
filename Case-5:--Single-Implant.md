@@ -34,12 +34,15 @@ This will help us with final positioning of the implant, to be able to visualize
 ![](https://dl.dropboxusercontent.com/u/2586482/odc_public_documentation/case5_single_implant/splint_outline.gif)
 
 ## Splint Base
-* Preess "Calculate Splint Base"
-*It is very important for this step that your view matches the direction of the insertion axis!
+* Change the view to look directly down on the model
+* Press "Calculate Splint Base"
+* It is very important for this step that your view matches the direction of the insertion axis!
+* Case5_2.blend has this step completed
 ![](https://dl.dropboxusercontent.com/u/2586482/odc_public_documentation/case5_single_implant/splint_base.gif)
 
 ## Outer Cylinder
 ![](https://dl.dropboxusercontent.com/u/2586482/odc_public_documentation/case5_single_implant/outer_cylinder.gif)
+*  Case5_3.blend has this step completed
 
 ## Finalize the Guide
 ![](https://dl.dropboxusercontent.com/u/2586482/odc_public_documentation/case5_single_implant/finalize_guide.gif)
