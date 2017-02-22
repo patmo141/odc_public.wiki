@@ -41,8 +41,12 @@ This will help us with final positioning of the implant, to be able to visualize
 ![](https://dl.dropboxusercontent.com/u/2586482/odc_public_documentation/case5_single_implant/splint_base.gif)
 
 ## Outer Cylinder
-![](https://dl.dropboxusercontent.com/u/2586482/odc_public_documentation/case5_single_implant/outer_cylinder.gif)
+*  Select the implant and press "Link Selected Implants" in the **Splint Panel**
+*  Then in the **Impalant Panel** press "Place Guide Cylinder"
+*  Use the Undo/Redo panel to control the distance from the top of the cylinder to the apex of implant
+*  Use the constrained grab (G + Z + Z) to re-position the top of the cylinder if needed
 *  **Case5_3.blend** has this step completed
+![](https://dl.dropboxusercontent.com/u/2586482/odc_public_documentation/case5_single_implant/outer_cylinder.gif)
 
 ## Finalize the Guide
 ![](https://dl.dropboxusercontent.com/u/2586482/odc_public_documentation/case5_single_implant/finalize_guide.gif)
