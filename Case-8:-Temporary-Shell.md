@@ -12,6 +12,7 @@ It empowers users to accomplish their ideas with less effort.
 * Select all of your crown units in the 3DView by **'Shift + RightClick'**
 * Press **"Plan Selected Units as Bridge."** 
 * Use the function **"Make Bridge Shell"** to apply boolean modifiers to join all of the teeth.  Ensure that the teeth overlap enough at the contacts to join.
+*  **"waxup_case8_1.blend"** has this step completed
 ![](https://dl.dropboxusercontent.com/u/2586482/odc_public_documentation/Case8/solid_bridge.gif)
 
 ## Subtract Cast Method 1:
