@@ -5,6 +5,7 @@ This is a relatively easy concept, however the number of steps needed to perform
 It empowers users to accomplish their ideas with less effort.
 
 ## Start with your waxup file
+*  Or you can open the provided **"waxup_case8.blend"**
 ![](https://dl.dropboxusercontent.com/u/2586482/odc_public_documentation/Case8/waxup.png)
 
 ## Assign Teeth to a Bridge and Join Together
