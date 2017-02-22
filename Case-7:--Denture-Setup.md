@@ -1,8 +1,5 @@
 # Denture Setup
-In this case, we will experiment with and showcase some of the newest features in ODC.  Primarily
-1. Better occlusal relationships in the included tooth libraries.  
-2. Applying those relationships to different arch forms
-3. Physics based modelling of tooth positions
+ODC has some tools to help plan large sets of teeth quickly.  These tools are being improved right now.  The tools demonstrated in this case are the older versions and hopefully will soon be replaced with improved occlusion and adaptation to the curve.
 
 ## Import the Models
 These models are already mounted.  Ignore the small bumps on the surface.  The are resin blobs placed on the casts to help scan the edentulous model.
