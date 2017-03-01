@@ -19,5 +19,16 @@ Currently this addon is based on 2.77a, soon to be upgraded to 2.78b.
 5. Enable the Addon Dependencies (save user settings again)
 ![](https://dl.dropboxusercontent.com/u/2586482/odc_public_documentation/mes_relax.png)
 ![](https://dl.dropboxusercontent.com/u/2586482/odc_public_documentation/loop_tools.png)
+
+6.  To Update the Addon Later
+*  Download the latest version
+*  Disable the addon in user preferences (there will be an error)
+*  Delete the addon
+*  Save user preferences
+*  Re-Start Blender
+*  Re-Install as from above
+*  You will loose any of your saved ODC settings unfortunately (like path's to custom bracket libraries etc).  If you need to update frequently, the "Developer" installation is recommended.
+![](https://dl.dropboxusercontent.com/u/2586482/odc_public_documentation/install_from_zip/uninstall_from_zip.gif)
+
 ##Setup for Developers##
 To be a developer, or if you would like to update the addon frequently, follow these [instructions](https://github.com/patmo141/odc_public/wiki/Install-Intermediate).
