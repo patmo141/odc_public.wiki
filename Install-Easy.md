@@ -14,7 +14,7 @@ Currently this addon is based on 2.77a, soon to be upgraded to 2.78b.
 ![](https://dl.dropboxusercontent.com/u/2586482/odc_public_documentation/install_from_file2.png)
 
 4. To enable the Addon, Check the box and save user setttings.  You may need to type in the search bar to help find it.
-![](https://dl.dropboxusercontent.com/u/2586482/odc_public_documentation/enable%20addon.png)
+![](https://www.dropbox.com/s/qj6sf6avw5eam4l/enable%20addon.png?dl=0)
 
 5. Enable the Addon Dependencies (save user settings again)
 ![](https://dl.dropboxusercontent.com/u/2586482/odc_public_documentation/mes_relax.png)
