@@ -5,7 +5,7 @@ Currently this addon is based on 2.77a, soon to be upgraded to 2.78b.
 
 ## Install from .zip
 1. Download the source as a .zip from the [main github page](https://github.com/patmo141/odc_public)
-![](https://www.dropbox.com/s/hrez0hg76dakhpg/download_zip.png?dl=1)
+[[images/easy_install/download_zip.png]]
 
 2. Open Blender user preferences and press the install from file button.
 ![](https://dl.dropboxusercontent.com/u/2586482/odc_public_documentation/insall_from_file.png)
