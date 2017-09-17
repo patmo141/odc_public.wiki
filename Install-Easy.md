@@ -11,7 +11,7 @@ Currently this addon is based on 2.77a, soon to be upgraded to 2.78b.
 [[images/easy_install/install_from_file.png]]
 
 3. Navigate to where you downloaded the source.  Select the file and press 'Install From File"
-[[images/easy_install//install_from_file2.png]]
+[[images/easy_install/install_from_file2.png]]
 
 4. To enable the Addon, Check the box and save user setttings.  You may need to type in the search bar to help find it.
 [[images/easy_install/enable_addon.png]]
