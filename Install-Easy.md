@@ -28,7 +28,7 @@ Currently this addon is based on 2.77a, soon to be upgraded to 2.78b.
   *  Re-Start Blender
   *  Re-Install as from above
   *  You will loose any of your saved ODC settings unfortunately (like path's to custom bracket libraries etc).  If you need to update frequently, the "Developer" installation is recommended.
-[[images/easy_install/install_from_zip/uninstall_from_zip.gif]]
+[[images/install_from_zip/uninstall_from_zip.gif]]
 
 ## Setup for Developers
 To be a developer, or if you would like to update the addon frequently, follow these [instructions](https://github.com/patmo141/odc_public/wiki/Install-Intermediate).
