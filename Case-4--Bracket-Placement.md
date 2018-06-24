@@ -19,4 +19,4 @@ As in the previous 3 exercises
 [[images/indirect_bonding/bracket_guides.gif]]
 
 ## Join the Brackets to Model for Printing
-[[imates/indirect_bonding/model_for_printing.gif]]
+[[images/indirect_bonding/model_for_printing.gif]]
