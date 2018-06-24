@@ -5,7 +5,7 @@ By working through these examples, it should get you familiar with some very use
 [warmup.blend](https://dl.dropboxusercontent.com/u/2586482/odc_public_documentation/warmup/warmup.blend)
 
 It should look like this when you open it.
-![](https://dl.dropboxusercontent.com/u/2586482/odc_public_documentation/warmup/open_file.gif)
+[[https://github.com/pamto141/odc_public/blob/master/images/warmup/open_file.gif|alt=Open File]]
 
 ## Rename it with you name.
 * File -> Save As -> lastname_firstname_warmup.blend
