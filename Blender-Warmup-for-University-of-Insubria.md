@@ -5,9 +5,9 @@ By working through these examples, it should get you familiar with some very use
 [warmup.blend](https://dl.dropboxusercontent.com/u/2586482/odc_public_documentation/warmup/warmup.blend)
 
 It should look like this when you open it.
-[[https://github.com/patmo141/odc_public/blob/master/images/warmup/open_file.gif]]
+[[images/warmup/open_file.gif]]
 
-## Rename it with you name.
+## Rename it with your name.
 * File -> Save As -> lastname_firstname_warmup.blend
 
 ## Challenge 1:  Make Box Original look like Box_1.  [Video](https://youtu.be/CksWA0P5DUw)
