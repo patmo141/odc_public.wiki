@@ -8,7 +8,7 @@ You can pick any of the models from the previous cases to work with.
 [[images/tooth_animation/case_1.png]]
 
 ## Isolate the Teeth [Video](https://youtu.be/OtYBRUn_sJw)
-This is by far the most laborious process in digital orthodontics.  There are many research papers dedicated to streamlining and even automating this task. Unfortunately, in Blender, that task is still fairly manual.  I have provided 2 cases with all of the teeth separated.  I would like to you repeat this process for 1 quadrant, then re-open the file I have provided and start there to save time.  It takes about 25-30 minutes to separate all the teeth in an arch.  It is important to save frequently during the segmentation process.  Occasionally bad mesh topology can cause the cut_mesh addon to crash.
+This is by far the most laborious process in digital orthodontics.  There are many research papers dedicated to streamlining and even automating this task. Unfortunately, in Blender, that task is still fairly manual.  I have provided 2 cases with all of the teeth separated.  I would like to you repeat this process for 1 quadrant, then re-open the file I have provided and start there to save time.  It takes **about 25-30 minutes** to separate all the teeth in an arch.  It is important to save frequently during the segmentation process.  Occasionally bad mesh topology can cause the cut_mesh addon to crash.
 
 [[images/tooth_animation/teeth_separated.png]]
 * **Case6_0.blend** has this model with all teeth sectioned
