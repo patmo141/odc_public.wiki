@@ -9,7 +9,7 @@ As in the previous 3 exercises
 *  Give it a material if you like
 [[images/indirect_bonding/align_model.png]]
 ## Enable The Ortho Tab, select a bracket and place it.
-[[/indirect_bonding/basic_bracket.gif]]
+[[images/indirect_bonding/basic_bracket.gif]]
 
 ## Repeat to place brackets around the arch
 [[images/indirect_bonding/root_angulations.png]]
