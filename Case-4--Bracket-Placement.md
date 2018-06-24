@@ -1,5 +1,5 @@
 # Bracket Placement
-  In this exercise, we will use some of the orthodontic planning functions in ODC.  The "bracket library" that comes with ODC is **ARTIFICIAL** and does not represent any clinically useful or commercially available brackets.  They are simply there as place holder.  I attempted to model them in a way which might represent some of the straight wire appliance systems, but obtaining high fidelity CAD models from the manufacturer would be necessary to
+  In this exercise, we will use some of the orthodontic planning functions in ODC.  The "bracket library" that comes with ODC is **ARTIFICIAL** and does not represent any clinically useful or commercially available brackets.  They are simply there as place holder.  I attempted to model them in a way which might represent some of the straight wire appliance systems, but obtaining high fidelity CAD models from the manufacturer would be necessary to do any real world planning.
 
 ##  Import models and Center Them
 As in the previous 3 exercises
