@@ -2,7 +2,7 @@
 By working through these examples, it should get you familiar with some very useful and basic skills in working your way around the **3D View** and the **Outliner**. It will also give you some insight into the **Tools Panel** and the "N Panel" within the 3D View.
 
 ##  Download the Base File
-[warmup.blend](https://dl.dropboxusercontent.com/u/2586482/odc_public_documentation/warmup/warmup.blend)
+[warmup.blend](https://www.dropbox.com/s/2l66eiyv1p9p1um/warmup.blend?dl=0)
 
 It should look like this when you open it.
 [[images/warmup/open_file.gif]]
